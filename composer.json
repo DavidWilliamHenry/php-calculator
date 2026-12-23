@@ -1,0 +1,22 @@
+{
+    "name": "davidwilliamhenry/php-calculator",
+    "description": "A genuine PHP calculator library for arithmetic, percentage, and safe expression evaluation.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://bathroomremodelingchandler-az.com/",
+    "authors": [
+        {
+            "name": "Oliver Grant"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "DavidWilliamHenry\\PhpCalculator\\": "src/"
+        }
+    },
+    "keywords": ["calculator", "math", "arithmetic", "expression"],
+    "minimum-stability": "stable"
+}
